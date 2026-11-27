@@ -182,6 +182,4 @@ Tests/test_cfg_engine.py::test_count_ambiguities_non_ambiguous            PASSED
 
 ---
 
-## Team Contributions and Acknowledgements
 
-Complete this section only after confirming actual member-wise work. Do not claim a task was completed by a member unless that member performed it.
