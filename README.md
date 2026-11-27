@@ -1,8 +1,6 @@
 # CFG Derivation & Parse Tree Visualizer — Group 6
 
-**Course:** CSET302 – Automata Theory and Computability  
-**University:** Bennett University  
-**Faculty:** Dr. Vicky Vikrant  
+
 **Technology:** Python 3.12, Streamlit ≥ 1.37, Lark ≥ 1.1.9 (Earley parser), Graphviz (via Streamlit)
 
 ---
